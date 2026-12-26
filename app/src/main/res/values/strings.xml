@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">نبض الترجمة</string>
+    <string name="app_subtitle">Nabd AI</string>
+    <string name="tile_label">نبض الترجمة</string>
+    <string name="notif_channel_name">الترجمة الفورية والدبلجة</string>
+    <string name="notif_channel_desc">يتحكم بالترجمة العائمة والدبلجة الصوتية من شريط الإشعارات بدون أي أزرار فوق الفيلم</string>
+</resources>
